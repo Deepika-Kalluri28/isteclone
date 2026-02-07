@@ -1,0 +1,313 @@
+/* Basic reset */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+/* Base typography */
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	line-height: 1.6;
+	background-color: #f4f4f4;
+	color: #222;
+}
+
+
+/* Header with background image */
+header {
+	background: url("https://engg.cambridge.edu.in/wp-content/uploads/2023/07/ISTE-scaled.jpg") no-repeat center center/cover;
+	background-color: #35424a;
+	color: #ffffff;
+  min-height: 40vh;
+  padding-bottom: 32px;
+	position: relative;
+}
+
+/* Navigation positioned at top of header */
+nav {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	max-width: 1200px;
+	width: calc(100% - 40px);
+	margin: 0 auto;
+	padding: 18px 20px;
+	position: absolute;
+	top: 0;
+	left: 50%;
+	transform: translateX(-50%);
+	z-index: 60;
+}
+
+.logo {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+.logo img { height: 48px; display:block }
+.logo h2 { color: #fff; font-size: 20px; margin: 0; }
+
+/* Hamburger (mobile) */
+.hamburger {
+	display: none;
+	width: 34px;
+	height: 28px;
+	flex-direction: column;
+	justify-content: center;
+	gap: 4px;
+	cursor: pointer;
+}
+.hamburger span {
+	display: block;
+	height: 3px;
+	width: 100%;
+	background: #ffffff;
+	border-radius: 3px;
+	transition: transform 0.25s ease, opacity 0.25s ease;
+}
+.hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.hamburger.open span:nth-child(2) { opacity: 0; }
+.hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* Nav links */
+#nav-menu {
+	list-style: none;
+	display: flex;
+	gap: 20px;
+	align-items: center;
+}
+#nav-menu li a {
+	color: #ffffff;
+	text-decoration: none;
+	font-size: 16px;
+	padding: 6px 8px;
+}
+#nav-menu li a:hover { text-decoration: underline; }
+
+/* Page sections */
+main, section {
+  padding: 48px 20px;
+  max-width: 1200px;
+  margin: 0 auto 28px;
+}
+
+section { background: #fff; padding: 28px; border-radius: 6px; justify-items: center; }
+
+/* Events grid (responsive) */
+#events .events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+.event-card {
+	background: #ffffff;
+	border-radius: 6px;
+	overflow: hidden;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+	text-align: left;
+}
+.event-card img { width: 100%; height: 160px; object-fit: cover; display: block; }
+.event-card h3 { font-size: 18px; margin: 12px; color: #222; }
+.event-card p { font-size: 14px; color: #555; margin: 0 12px 12px; }
+
+/* faculty grid */
+ 
+.staff-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.staff {
+    text-align: center;
+    padding: 15px;
+    border: 1px solid #ccc;
+     border-radius: 8px; 
+     box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+     width: 100%; 
+     box-sizing: border-box; 
+}
+.staff img {
+width: 100%;
+max-width: 150px;
+height: auto;
+border-radius: 50%;
+margin-bottom: 10px;
+}
+.staff h3 {
+    color: black;
+}
+.staff p {
+    /* color:black; */
+    font-size: 0.9em;
+}
+/* sliding sponsers */
+/* #sponsers { */
+    /* width: 100%; */
+    /* padding: 40px 0; */
+    /* overflow: hidden; */
+/* } */
+
+#sponsers{
+  padding: 20px 0;
+}
+
+.sponser-slider {
+    width: 100%;
+background: #fff;
+    overflow: hidden;
+    padding: 20px 0;
+
+}
+.sponser-track {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 30px;
+    align-items: center;
+}
+.sponser-track img {
+  height: 70px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* Additional rules to support the HTML which uses the class name
+   "sponser-tracker" (some files use -tracker vs -track). These
+   ensure a horizontal, hidden-overflow container suitable for JS
+   based infinite scrolling. */
+.sponser-tracker {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 30px;
+  align-items: center;
+}
+.sponser-tracker img {
+  height: 70px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+/*.sponser-track:hover.sponser-track {
+animation-play-state: paused;
+}
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}*/
+
+/* Footer with horizontal headings and content underneath */
+/* Footer main */
+footer {
+  background-color: #001f48;
+  color: #ffffff;
+  padding: 40px 0 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Container */
+.footer-container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 0 20px;
+  justify-content: space-evenly;
+}
+
+/* Each column */
+.footer-col h4 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: white;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.footer-col ul li a:hover {
+  color: white;
+}
+
+/* Social icons */
+.social-links a {
+  font-size: 18px;
+  margin-right: 12px;
+  color: #ffffff;
+}
+
+.social-links a:hover {
+  color:white;
+}
+
+/* Contact section */
+.footer-col i {
+  margin-right: 10px;
+  color: white;
+}
+
+/* Bottom bar */
+.footer-bottom {
+    display: block;
+  text-align: center;
+  margin-bottom: 0px;
+  padding-bottom: 0;
+  /* padding: 15px 0; */
+  font-size: 14px;
+}
+/* for mobiles */
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .social-links a {
+    margin: 0 8px;
+  }
+}
+
+
+/* Responsive breakpoints */
+@media (max-width: 1024px) {
+  /* keep auto-fit but allow slightly larger gaps on medium screens */
+  #events .events-grid { gap: 18px; }
+}
+@media (max-width: 768px) {
+	.hamburger { display: flex; }
+	#nav-menu { display: none; position: absolute; top: 62px; left: 0; right: 0; background: rgba(21,34,42,0.98); flex-direction: column; gap: 0; padding: 12px 16px; }
+	#nav-menu.active { display: flex; }
+	#nav-menu li { margin: 8px 0; }
+
+	#events .events-grid { grid-template-columns: repeat(2, 1fr); }
+
+	.footer-container { flex-direction: column; gap: 12px; }
+}
+@media (max-width: 480px) {
+  header { min-height: 30vh; }
+  header h2.page-title { font-size: 22px; top: 52%; }
+	#events .events-grid { grid-template-columns: 1fr; }
+}
+
+/* small visual helpers */
+a { color: inherit }
+
+/* End of stylesheet */
